@@ -1,0 +1,8 @@
+{
+  "name": " مواقع الشبكات",
+  "description": "تطبيق لتجميع وإدارة لوكيشنات مواقع اتصالات وفودافون وأورنج وفتح الموقع مباشرة على الخريطة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">مواقع الشبكات</string>
+    <string name="app_subtitle">دليل مواقع اتصالات وفودافون وأورنج ووي</string>
+
+    <!-- Navigation -->
+    <string name="nav_sites">المواقع</string>
+    <string name="nav_quick">وصول سريع</string>
+    <string name="nav_tools">الإعدادات</string>
+
+    <!-- Operators -->
+    <string name="operator_all">الكل</string>
+    <string name="operator_etisalat">اتصالات</string>
+    <string name="operator_vodafone">فودافون</string>
+    <string name="operator_orange">أورنج</string>
+    <string name="operator_we">وي</string>
+    <string name="filter_favorites">المفضلة</string>
+
+    <!-- Actions -->
+    <string name="action_add_site">إضافة موقع</string>
+    <string name="action_open_location">افتح اللوكيشن</string>
+    <string name="action_directions">توجيه</string>
+    <string name="action_copy_coords">نسخ الإحداثيات</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_save">حفظ الموقع</string>
+    <string name="action_update">حفظ التعديلات</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_paste_clipboard">لصق من الحافظة</string>
+    <string name="action_clear_search">مسح البحث</string>
+    <string name="action_clear_filters">عرض الكل</string>
+    <string name="action_close">إغلاق</string>
+
+    <!-- Search & Sort -->
+    <string name="search_placeholder">ابحث بالكود، الاسم، المنطقة، أو الملاحظات...</string>
+    <string name="sort_newest">الأحدث</string>
+    <string name="sort_name">الاسم</string>
+    <string name="sort_recent">آخر فتح</string>
+    <string name="sort_favorites">المفضلة أولاً</string>
+
+    <!-- Empty States -->
+    <string name="empty_sites_title">مفيش مواقع محفوظة لسه</string>
+    <string name="empty_sites_subtitle">لا توجد مواقع محمّلة حالياً داخل التطبيق. ضع ملفات المواقع داخل مجلد assets بالمشروع لتظهر هنا تلقائياً.</string>
+    <string name="empty_filter_title">مفيش نتائج مطابقة</string>
+    <string name="empty_filter_subtitle">جرّب تغيّر كلمة البحث أو تلغي الفلتر الحالي.</string>
+    <string name="empty_recent_subtitle">أي موقع هتفتحه على الخريطة هيظهر هنا للوصول السريع.</string>
+    <string name="empty_favorites_subtitle">اضغط على علامة النجمة في أي موقع عشان تثبّته هنا.</string>
+
+    <!-- Add / Edit Form -->
+    <string name="form_title_add">إضافة موقع جديد</string>
+    <string name="form_title_edit">تعديل الموقع</string>
+    <string name="form_smart_parse_label">لصق رابط جوجل ماب أو إحداثيات (ذكي)</string>
+    <string name="form_smart_parse_hint">مثال: 30.0444, 31.2357 أو رابط maps.app.goo.gl أو رسالة واتساب</string>
+    <string name="form_operator_label">الشبكة</string>
+    <string name="form_site_code_label">كود الموقع (اختياري)</string>
+    <string name="form_site_code_hint">مثال: CAI-1024</string>
+    <string name="form_site_name_label">اسم الموقع</string>
+    <string name="form_site_name_hint">مثال: برج مدينة نصر - عباس العقاد</string>
+    <string name="form_site_type_label">نوع الموقع</string>
+    <string name="form_governorate_label">المحافظة</string>
+    <string name="form_area_label">المنطقة / العنوان</string>
+    <string name="form_lat_label">خط العرض (Lat)</string>
+    <string name="form_lng_label">خط الطول (Lng)</string>
+    <string name="form_url_label">رابط الخريطة المباشر (اختياري)</string>
+    <string name="form_notes_label">ملاحظات الوصول</string>
+    <string name="form_notes_hint">رقم الحارس، مكان المفتاح، مدخل العمارة...</string>
+
+    <!-- Quick Access -->
+    <string name="quick_nearby_title">افتح القريب منك فوراً على الخريطة</string>
+    <string name="quick_nearby_subtitle">بحث مباشر عن أقرب مواقع وفروع الشبكات في Google Maps</string>
+    <string name="quick_recent_title">آخر مواقع فتحتها</string>
+    <string name="quick_favorites_title">المواقع المثبّتة</string>
+    <string name="quick_search_etisalat">اتصالات القريبة</string>
+    <string name="quick_search_vodafone">فودافون القريبة</string>
+    <string name="quick_search_orange">أورنج القريبة</string>
+    <string name="quick_search_we">وي القريبة</string>
+
+    <!-- Tools / Import & Export -->
+    <string name="tools_stats_title">توزيع المواقع حسب الشبكة</string>
+    <string name="tools_bulk_paste_title">استيراد سريع من نص أو شيت</string>
+    <string name="tools_bulk_paste_desc">الصق قائمة مواقع (كل موقع في سطر: الكود، الشبكة، خط العرض، خط الطول أو رابط، الاسم، المنطقة).</string>
+    <string name="tools_bulk_paste_hint">E1024, اتصالات, 30.0444, 31.2357, مدينة نصر\nVF402, فودافون, https://maps.app.goo.gl/..., المعادي</string>
+    <string name="tools_bulk_import_button">تحليل واستيراد القائمة</string>
+    <string name="tools_file_import_title">استيراد من ملف CSV أو JSON</string>
+    <string name="tools_file_import_button">اختيار ملف</string>
+    <string name="tools_export_title">نسخ احتياطي ومشاركة</string>
+    <string name="tools_export_csv">حفظ CSV</string>
+    <string name="tools_export_json">حفظ JSON</string>
+    <string name="tools_share_all">مشاركة القائمة</string>
+    <string name="tools_storage_note">قواعد بيانات المواقع ولينكات المايكرويف مدمجة مع التطبيق ومحمية من الإضافة أو التعديل أو الحذف أو استيراد الملفات. يمكنك إضافة صور وسجلات زيارات داخل كل موقع وحفظها محلياً على جهازك.</string>
+    <string name="tools_clear_all">مسح جميع المواقع</string>
+
+    <!-- Messages -->
+    <string name="msg_coords_copied">تم نسخ الإحداثيات</string>
+    <string name="msg_link_copied">تم نسخ رابط الموقع</string>
+    <string name="msg_map_error">لا يوجد تطبيق خرائط متاح لفتح الرابط</string>
+    <string name="msg_site_saved">تم حفظ الموقع بنجاح</string>
+    <string name="msg_site_updated">تم تحديث الموقع بنجاح</string>
+    <string name="msg_site_deleted">تم حذف الموقع</string>
+    <string name="msg_smart_parsed">تم استخراج بيانات الموقع تلقائياً</string>
+    <string name="msg_smart_parse_failed">لم يتم العثور على رابط خريطة أو إحداثيات صحيحة</string>
+    <string name="msg_clipboard_empty">الحافظة فارغة</string>
+    <string name="msg_delete_confirm_title">حذف الموقع؟</string>
+    <string name="msg_delete_confirm_body">هل تريد حذف هذا الموقع من قائمة جهازك نهائياً؟</string>
+    <string name="msg_clear_all_title">مسح كل المواقع؟</string>
+    <string name="msg_clear_all_body">سيتم حذف جميع المواقع المحفوظة محلياً على هذا الجهاز.</string>
+    <string name="msg_validation_error">أدخل اسم الموقع ورابط خريطة أو إحداثيات صحيحة</string>
+    <string name="msg_no_location_data">لا توجد إحداثيات أو رابط خريطة لهذا الموقع</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_favorite_toggle">تبديل المفضلة</string>
+    <string name="cd_more_options">خيارات الموقع</string>
+    <string name="cd_hero_banner">خريطة شبكات اتصالات وفودافون وأورنج ووي</string>
+    <string name="cd_empty_illustration">رسم توضيحي لمواقع الشبكات</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_operator_icon">أيقونة الشبكة</string>
+</resources>

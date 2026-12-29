@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">Telecom Sites</string>
+    <string name="app_subtitle">Etisalat, Vodafone, Orange &amp; WE site directory</string>
+
+    <!-- Navigation -->
+    <string name="nav_sites">Sites</string>
+    <string name="nav_quick">Quick</string>
+    <string name="nav_tools">Settings</string>
+
+    <!-- Operators -->
+    <string name="operator_all">All</string>
+    <string name="operator_etisalat">Etisalat</string>
+    <string name="operator_vodafone">Vodafone</string>
+    <string name="operator_orange">Orange</string>
+    <string name="operator_we">WE</string>
+    <string name="filter_favorites">Favorites</string>
+
+    <!-- Actions -->
+    <string name="action_add_site">Add Site</string>
+    <string name="action_open_location">Open Location</string>
+    <string name="action_directions">Directions</string>
+    <string name="action_copy_coords">Copy Coordinates</string>
+    <string name="action_share">Share</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save Site</string>
+    <string name="action_update">Save Changes</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_paste_clipboard">Paste from Clipboard</string>
+    <string name="action_clear_search">Clear Search</string>
+    <string name="action_clear_filters">Show All</string>
+    <string name="action_close">Close</string>
+
+    <!-- Search & Sort -->
+    <string name="search_placeholder">Search by code, name, area, or notes...</string>
+    <string name="sort_newest">Newest</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_recent">Recent</string>
+    <string name="sort_favorites">Favorites First</string>
+
+    <!-- Empty States -->
+    <string name="empty_sites_title">No saved sites yet</string>
+    <string name="empty_sites_subtitle">No sites are currently loaded in the app. Place your site files in the project assets folder to show them automatically.</string>
+    <string name="empty_filter_title">No matching results</string>
+    <string name="empty_filter_subtitle">Try changing your search keyword or clearing the current filter.</string>
+    <string name="empty_recent_subtitle">Any site you open on the map will appear here for quick access.</string>
+    <string name="empty_favorites_subtitle">Tap the star icon on any site to pin it here.</string>
+
+    <!-- Add / Edit Form -->
+    <string name="form_title_add">Add New Site</string>
+    <string name="form_title_edit">Edit Site</string>
+    <string name="form_smart_parse_label">Paste Google Maps Link or Coords (Smart)</string>
+    <string name="form_smart_parse_hint">e.g. 30.0444, 31.2357 or maps.app.goo.gl link or WhatsApp message</string>
+    <string name="form_operator_label">Operator</string>
+    <string name="form_site_code_label">Site Code (Optional)</string>
+    <string name="form_site_code_hint">e.g. CAI-1024</string>
+    <string name="form_site_name_label">Site Name</string>
+    <string name="form_site_name_hint">e.g. Nasr City Tower - Abbas El Akkad</string>
+    <string name="form_site_type_label">Site Type</string>
+    <string name="form_governorate_label">Governorate</string>
+    <string name="form_area_label">Area / Address</string>
+    <string name="form_lat_label">Latitude (Lat)</string>
+    <string name="form_lng_label">Longitude (Lng)</string>
+    <string name="form_url_label">Direct Map URL (Optional)</string>
+    <string name="form_notes_label">Access Notes</string>
+    <string name="form_notes_hint">Guard phone, key location, building entrance...</string>
+
+    <!-- Quick Access -->
+    <string name="quick_nearby_title">Open nearby sites instantly</string>
+    <string name="quick_nearby_subtitle">Direct search for nearest operator towers &amp; branches in Google Maps</string>
+    <string name="quick_recent_title">Recently Opened</string>
+    <string name="quick_favorites_title">Pinned Favorites</string>
+    <string name="quick_search_etisalat">Nearby Etisalat</string>
+    <string name="quick_search_vodafone">Nearby Vodafone</string>
+    <string name="quick_search_orange">Nearby Orange</string>
+    <string name="quick_search_we">Nearby WE</string>
+
+    <!-- Tools / Import & Export -->
+    <string name="tools_stats_title">Sites Distribution by Operator</string>
+    <string name="tools_bulk_paste_title">Quick Import from Text or Sheet</string>
+    <string name="tools_bulk_paste_desc">Paste a list of sites (one per line: code, operator, lat, lng or URL, name, area).</string>
+    <string name="tools_bulk_paste_hint">E1024, Etisalat, 30.0444, 31.2357, Nasr City\nWE402, WE, https://maps.app.goo.gl/..., Maadi</string>
+    <string name="tools_bulk_import_button">Parse &amp; Import List</string>
+    <string name="tools_file_import_title">Import from CSV or JSON File</string>
+    <string name="tools_file_import_button">Choose File</string>
+    <string name="tools_export_title">Backup &amp; Share</string>
+    <string name="tools_export_csv">Save CSV</string>
+    <string name="tools_export_json">Save JSON</string>
+    <string name="tools_share_all">Share List</string>
+    <string name="tools_storage_note">Sites and microwave link databases are bundled with the app and locked from adding, editing, deleting, or importing files. You can still store offline photos and visit logs inside each site locally on your device.</string>
+    <string name="tools_clear_all">Clear All Sites</string>
+
+    <!-- Messages -->
+    <string name="msg_coords_copied">Coordinates copied</string>
+    <string name="msg_link_copied">Location link copied</string>
+    <string name="msg_map_error">No maps app available to open this link</string>
+    <string name="msg_site_saved">Site saved successfully</string>
+    <string name="msg_site_updated">Site updated successfully</string>
+    <string name="msg_site_deleted">Site deleted</string>
+    <string name="msg_smart_parsed">Location details extracted automatically</string>
+    <string name="msg_smart_parse_failed">No valid map link or coordinates found</string>
+    <string name="msg_clipboard_empty">Clipboard is empty</string>
+    <string name="msg_delete_confirm_title">Delete site?</string>
+    <string name="msg_delete_confirm_body">Do you want to permanently remove this site from your device?</string>
+    <string name="msg_clear_all_title">Clear all sites?</string>
+    <string name="msg_clear_all_body">All locally saved sites on this device will be removed.</string>
+    <string name="msg_validation_error">Enter a site name and a valid map link or coordinates</string>
+    <string name="msg_no_location_data">No coordinates or map link available for this site</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_favorite_toggle">Toggle favorite</string>
+    <string name="cd_more_options">Site options</string>
+    <string name="cd_hero_banner">Etisalat, Vodafone, Orange and WE networks map</string>
+    <string name="cd_empty_illustration">Telecom sites illustration</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_operator_icon">Operator icon</string>
+</resources>
